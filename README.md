@@ -61,6 +61,6 @@ Quotes_____________
 <br>
 <br>
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kaitogames&theme=radical" />
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaitogames&layout=donut&langs_count=5&hide_border=true&bg_color=020214&title_color=4a9cf5&text_color=ffffff&hide=hlsl,shaderlab" alt="Most used languages" />
+</p>
